@@ -1,0 +1,12 @@
+# Secrets: never commit these
+.env
+secrets.py
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Spotify login cache written by the server
+.cache*
